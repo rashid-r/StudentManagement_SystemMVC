@@ -1,0 +1,39 @@
+@model StudentManagement_SystemMVC.Models.LoginViewModel
+
+<div class="container-fluid mt-5">
+    <div class="row align-items-center">
+        <!-- Left Side: Image -->
+        <div class="col-md-6 p-0">
+            <img src="~/images/classroom.jpg" alt="Classroom Image" class="img-fluid h-100" style="object-fit: cover;" />
+        </div>
+
+        <!-- Right Side: Login Form and Buttons -->
+        <div class="col-md-6 d-flex align-items-center justify-content-center">
+            <div class="card shadow-lg p-4" style="width: 100%; max-width: 400px; background-color: #f8f9fa; border-radius: 15px;">
+                <div class="card-body text-center">
+                    <h2 class="card-title text-success">Welcome</h2>
+                    <p class="card-text text-muted mb-4">Please enter your credentials to access the system.</p>
+                    <form asp-action="Login" asp-controller="Account" method="post" class="text-start">
+                        <div asp-validation-summary="All" class="text-danger"></div>
+                        <div class="mb-3">
+                            <label asp-for="Email" class="form-label fw-bold text-primary">Email</label>
+                            <input asp-for="Email" class="form-control border-primary" placeholder="Enter email" style="border-radius: 10px;" />
+                            <span asp-validation-for="Email" class="text-danger"></span>
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="Password" class="form-label fw-bold text-primary">Password</label>
+                            <input asp-for="Password" type="password" class="form-control border-primary" placeholder="Enter password" style="border-radius: 10px;" />
+                            <span asp-validation-for="Password" class="text-danger"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 mb-2" style="background-color: #007bff; border-radius: 10px;">Login</button>
+                        <a asp-controller="Account" asp-action="Register" class="btn w-100" style="background-color: #6c757d; color: white; border-radius: 10px;">Register</a>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

@@ -1,0 +1,13 @@
+@model StudentManagement_SystemMVC.Models.Course
+
+<h2 class="mb-3">Edit Course</h2>
+<form asp-action="Edit">
+    <input type="hidden" asp-for="CourseId" />
+    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+    <!-- Similar fields as Create -->
+    <button type="submit" class="btn btn-primary">Update</button>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

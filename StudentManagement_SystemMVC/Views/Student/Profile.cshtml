@@ -1,0 +1,21 @@
+@model StudentManagement_SystemMVC.Models.Student
+
+<h2 class="mb-3">My Profile</h2>
+<div class="card shadow">
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-3">Name</dt>
+            <dd class="col-sm-9">@Model.Name</dd>
+            <dt class="col-sm-3">Email</dt>
+            <dd class="col-sm-9">@Model.Email</dd>
+            <dt class="col-sm-3">Gender</dt>
+            <dd class="col-sm-9">@Model.Gender</dd>
+            <dt class="col-sm-3">DOB</dt>
+            <dd class="col-sm-9">@Model.DOB.ToShortDateString()</dd>
+            <dt class="col-sm-3">Class</dt>
+            <dd class="col-sm-9">@Model.Class</dd>
+            <dt class="col-sm-3">Address</dt>
+            <dd class="col-sm-9">@Model.Address</dd>
+        </dl>
+    </div>
+</div>
